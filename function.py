@@ -1,2 +1,2 @@
 
-print("Hellow Mulki!")
+#print("Hellow Mulki!")
